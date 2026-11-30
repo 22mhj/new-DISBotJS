@@ -1,0 +1,40 @@
+{
+  "userWarnings": [],
+  "customResponses": [],
+  "selfAssignableRoles": [],
+  "userLevels": [],
+  "reminders": [],
+  "notifyChannels": [],
+  "userNotificationPrefs": [],
+  "lastStatuses": [
+    [
+      "622366192731947018",
+      {
+        "status": "dnd",
+        "timestamp": 1796056335199
+      }
+    ],
+    [
+      "839153209159319613",
+      {
+        "status": "offline",
+        "timestamp": 1796058614455
+      }
+    ],
+    [
+      "1438499256347525212",
+      {
+        "status": "offline",
+        "timestamp": 1796056111377
+      }
+    ],
+    [
+      "1438606227100667946",
+      {
+        "status": "offline",
+        "timestamp": 1796056722146
+      }
+    ]
+  ],
+  "lastSaved": "2026-11-30T17:18:09.908Z"
+}
